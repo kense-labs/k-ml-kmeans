@@ -1,6 +1,6 @@
 # k-ml-kmeans
 
-K1692 · 中心聚类 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1692 · 中心聚类 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 一维 Lloyd K-Means 中心聚类器，迭代分配样本与更新质心并验证簇内平方和（Inertia）单调不增。
 
@@ -11,7 +11,7 @@ K1692 · 中心聚类 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ml_kmeans;`：
 
 ```sh
-k add kense-labs/k-ml-kmeans --version "^0.1.0"
+k add kense-labs/k-ml-kmeans --version "^0.1.1"
 k lock
 k audit
 ```
