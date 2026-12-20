@@ -1,0 +1,8 @@
+{
+  "scope": "一维 Lloyd K-Means 中心聚类器，迭代分配样本与更新质心并验证簇内平方和（Inertia）单调不增。",
+  "domain": "聚类数 k、样本数与迭代上限共 24 组状态。",
+  "mutant": [
+    "    if k < 1 || k > 4 || n < k || n > 16 || max_iter < 1 {",
+    "    if k < 1 || k >= 4 || n < k || n > 16 || max_iter < 1 {"
+  ]
+}
