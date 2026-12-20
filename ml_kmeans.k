@@ -2,7 +2,7 @@ namespace ml_kmeans;
 
 import std;
 import math;
-import .internal.core;
+import .internal.ml_kmeans_core;
 
 struct KMeansResult {
     ok:      bool    = false,
@@ -27,7 +27,7 @@ fn fit_clusters(xs: const f64[:], k: i64, max_iter: i64) -> KMeansResult {
     for c in 0..k { out.centers[c] = xs[(c * n) / k]; }
     for it in 0..max_iter {
         for i in 0..n {
-            out.assign[i] = core::nearest_center(xs[i], out.centers[..], k);
+            out.assign[i] = ml_kmeans_core::nearest_center(xs[i], out.centers[..], k);
         }
         var sums: f64[4] = [0.0; 4];
         var cnts: i64[4] = [0; 4];
@@ -42,7 +42,7 @@ fn fit_clusters(xs: const f64[:], k: i64, max_iter: i64) -> KMeansResult {
     }
     var inertia = 0.0;
     for i in 0..n {
-        let c = core::nearest_center(xs[i], out.centers[..], k);
+        let c = ml_kmeans_core::nearest_center(xs[i], out.centers[..], k);
         out.assign[i] = c;
         let d = xs[i] - out.centers[c];
         inertia += d * d;
